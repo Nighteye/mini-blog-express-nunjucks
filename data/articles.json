@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Premier article",
+    "content": "Ceci est le contenu du premier article.",
+    "date": "2025-09-01T10:00:00Z"
+  },
+  {
+    "title": "Deuxième article",
+    "content": "Un autre article d'exemple avec Nunjucks.",
+    "date": "2025-09-15T14:30:00Z"
+  },
+  {
+    "title": "Mon troisième article",
+    "content": "Ceci est le contenu de mon troisième article.",
+    "date": "2025-09-29T21:46:42.618Z"
+  }
+]

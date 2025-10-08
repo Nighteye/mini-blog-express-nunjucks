@@ -1,0 +1,6 @@
+{
+    "watch": ["index.js", "public/", "views/"],
+    "ext": "js,njk,json",
+    "ignore": ["public/"],
+    "exec": "node index.js"
+}

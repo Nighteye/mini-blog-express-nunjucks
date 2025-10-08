@@ -1,0 +1,24 @@
+{% extends "layouts/base.njk" %}
+{% import "macros/ui.njk" as ui %}
+
+{% block title %}
+    Mes articles
+{% endblock %}
+
+{% block content %}
+    <h1>Liste de mes articles</h1>
+
+    {{ui.button("Ajouter un article", "/add-article")}}
+
+    <ul>
+        {% for article in articles %}
+            <li>
+                <h2>{{article.title}}</h2>
+                <small>Publié le {{ article.date | date("DD/MM/YYYY") }}</small>
+                <p>{{ article.content }}</p>
+            </li>
+        {% else %}
+            <li>Aucun article pour l’instant.</li>
+        {% endfor %}
+    </ul>
+{% endblock %}
