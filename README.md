@@ -96,5 +96,5 @@ Le serveur sera accessible sur 👉 [http://localhost:3333](http://localhost:333
 ## 👤 Auteur
 
 **Nighteye**  
-💼 [Profil GitHub](https://github.com/Nighteye)
-💬 Passionné par le design (Figma, Adobe XD) et le développement web (JS, Node.js, React…)
+- 💼 [Profil GitHub](https://github.com/Nighteye)
+- 💬 Passionné par le design (Figma, Adobe XD) et le développement web (JS, Node.js, React…)
